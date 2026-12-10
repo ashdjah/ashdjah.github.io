@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ashdjah - TWRP builds for Galaxy A02s</title>
-  <meta name="description" content="Device trees and recovery images for Samsung Galaxy A02s. TWRP 12.1 for SM-A025F and SM-A025F/DS, codename a02q.">
-  <meta name="keywords" content="ashdjah, TWRP, SM-A025F, a02q, Galaxy A02s, Samsung recovery, Android 12, MSM8953">
+  <title>TWRP for Samsung Galaxy A02s (SM-A025F / a02q) - ashdjah</title>
+  <meta name="description" content="TWRP 12.1 recovery for Samsung Galaxy A02s SM-A025F / SM-A025F/DS (a02q). Download recovery.tar for Odin, recovery.img for Heimdall, and source builds.">
+  <meta name="keywords" content="ashdjah, TWRP, Galaxy A02s TWRP, Samsung Galaxy A02s, SM-A025F, SM-A025F/DS, a02q, custom recovery, TWRP 12.1, recovery.tar, Odin, Heimdall, Android 12, MSM8953">
   <meta name="robots" content="index, follow">
+  <meta name="author" content="ashdjah">
   <meta name="theme-color" content="#0a0c0d">
   <link rel="canonical" href="https://ashdjah.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="ashdjah - TWRP builds for Galaxy A02s">
-  <meta property="og:description" content="Device trees, recovery images and build logs for SM-A025F / a02q.">
+  <meta property="og:title" content="TWRP for Samsung Galaxy A02s (SM-A025F / a02q)">
+  <meta property="og:description" content="Unofficial TWRP 12.1 recovery for SM-A025F / SM-A025F/DS (a02q). Odin recovery.tar, Heimdall image, source and build logs.">
   <meta property="og:url" content="https://ashdjah.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0c0d'/%3E%3Cpath d='M8 16h16M16 8v16' stroke='%238bd450' stroke-width='3'/%3E%3C/svg%3E">
   <style>
@@ -51,6 +52,8 @@
     .project h3 { margin: 0 0 .5rem; font-size: 1rem; }
     .project p { margin: 0 0 .75rem; color: var(--muted); }
     .meta { font: 11px/1.5 var(--mono); color: var(--muted); }
+    .faq h3 { margin: 1.4rem 0 .3rem; font-size: 1rem; }
+    .faq p { margin: 0; color: var(--muted); max-width: 50rem; }
     footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding: 1.5rem 1.25rem 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
     @media (max-width: 600px) {
       header.site { padding: .8rem 1rem; }
@@ -59,6 +62,22 @@
       footer { padding: 1.5rem 1rem 3rem; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TWRP for Samsung Galaxy A02s (a02q)",
+    "alternateName": "TWRP 12.1 for SM-A025F",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Android 12",
+    "softwareVersion": "12.1",
+    "url": "https://ashdjah.github.io/android_device_samsung_a02q/",
+    "downloadUrl": "https://github.com/ashdjah/android_device_samsung_a02q/releases",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": { "@type": "Person", "name": "ashdjah", "url": "https://github.com/ashdjah" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -69,10 +88,11 @@
 
   <main id="main">
     <p class="eyebrow">RECOVERY BUILDS / SM-A025F</p>
-    <h1>TWRP builds for Galaxy A02s</h1>
-    <p class="lede">Device trees, recovery images and build logs for SM-A025F and SM-A025F/DS, codename a02q.</p>
+    <h1>TWRP for Samsung Galaxy A02s</h1>
+    <p class="lede">Unofficial TWRP 12.1 custom recovery for the Samsung Galaxy A02s (SM-A025F and SM-A025F/DS, codename a02q). Snapdragon 450, Android 12 base, dynamic partitions. Device trees, recovery images and build logs.</p>
     <div class="actions">
       <a class="btn primary" href="https://ashdjah.github.io/android_device_samsung_a02q/">Project page</a>
+      <a class="btn" href="https://github.com/ashdjah/android_device_samsung_a02q/releases">Downloads</a>
       <a class="btn" href="https://github.com/ashdjah">GitHub repositories</a>
     </div>
 
@@ -83,6 +103,24 @@
         <p>Latest release 20261122d. Touch confirmed on one SM-A025F on 22 Nov 2026. Other panel variants still need reports. Source, Odin packages and build logs are linked from the project page.</p>
         <p class="meta"><a href="https://github.com/ashdjah/android_device_samsung_a02q/releases">Packages</a> / <a href="https://github.com/ashdjah/android_device_samsung_a02q/issues">Issues</a></p>
       </div>
+
+      <h2>Questions and answers</h2>
+      <div class="faq">
+        <h3>Which Samsung Galaxy A02s models are supported?</h3>
+        <p>SM-A025F and SM-A025F/DS, codename a02q. The SM-A025G variant is not supported by this device tree.</p>
+
+        <h3>How do I install TWRP on Galaxy A02s?</h3>
+        <p>Unlock the bootloader, load recovery.tar into the Odin AP slot with Auto Reboot off, then boot straight to recovery after PASS. Heimdall users write recovery.img to the recovery partition. Full steps are on the <a href="https://ashdjah.github.io/android_device_samsung_a02q/">project page</a>.</p>
+
+        <h3>Where do I download recovery.tar for SM-A025F?</h3>
+        <p>The <a href="https://github.com/ashdjah/android_device_samsung_a02q/releases">releases page</a> has recovery.tar, recovery.img and checksums. The latest build is 20261122d. Treat every build as experimental and read the known issues before flashing.</p>
+
+        <h3>Does this TWRP support Android 12 dynamic partitions?</h3>
+        <p>Yes. system, vendor, product and odm mount from /dev/block/mapper. Wipe support is still under test in <a href="https://github.com/ashdjah/android_device_samsung_a02q/issues/7">issue #7</a>.</p>
+
+        <h3>Is this official TWRP?</h3>
+        <p>No. It is an unofficial TWRP 12.1 device tree built from the Team Win Recovery Project sources.</p>
+      </div>
     </section>
 
     <section id="tr" lang="tr">
@@ -92,12 +130,30 @@
         <p>Son sürüm 20261122d. Dokunmatik, 22 Kas 2026'da tek bir SM-A025F cihazında doğrulandı. Diğer panel varyantları için rapor bekleniyor. Kaynak, Odin paketleri ve derleme kayıtları proje sayfasında.</p>
         <p class="meta"><a href="https://github.com/ashdjah/android_device_samsung_a02q/releases">Paketler</a> / <a href="https://github.com/ashdjah/android_device_samsung_a02q/issues">Sorunlar</a></p>
       </div>
+
+      <h2>Sık sorulan sorular</h2>
+      <div class="faq">
+        <h3>Hangi Samsung Galaxy A02s modelleri destekleniyor?</h3>
+        <p>SM-A025F ve SM-A025F/DS (kod adı a02q). SM-A025G bu cihaz ağacında desteklenmiyor.</p>
+
+        <h3>Galaxy A02s'e TWRP nasıl kurulur?</h3>
+        <p>Bootloader kilidini açın, recovery.tar dosyasını Odin'de AP alanına yükleyin ve Auto Reboot'u kapatın. PASS sonrası doğrudan recovery'ye girin. Heimdall kullanıyorsanız recovery.img dosyasını recovery bölümüne yazın. Adımların tamamı <a href="https://ashdjah.github.io/android_device_samsung_a02q/">proje sayfasında</a>.</p>
+
+        <h3>SM-A025F için recovery.tar nereden indirilir?</h3>
+        <p><a href="https://github.com/ashdjah/android_device_samsung_a02q/releases">Sürümler sayfasında</a> recovery.tar, recovery.img ve sağlama toplamları var. Son derleme 20261122d. Her derleme deneyseldir; flaşlamadan önce bilinen hataları okuyun.</p>
+
+        <h3>Bu TWRP, Android 12 dinamik bölümlerini destekliyor mu?</h3>
+        <p>Evet. system, vendor, product ve odm bölümleri /dev/block/mapper üzerinden bağlanır. Wipe desteği hâlâ test ediliyor (<a href="https://github.com/ashdjah/android_device_samsung_a02q/issues/7">#7</a>).</p>
+
+        <h3>Bu resmi TWRP mi?</h3>
+        <p>Hayır. Team Win Recovery Project kaynaklarıyla derlenen resmi olmayan bir TWRP 12.1 cihaz ağacı.</p>
+      </div>
     </section>
   </main>
 
   <footer>
     <span><a href="https://github.com/ashdjah/android_device_samsung_a02q">a02q device tree</a> / MIT</span>
-    <span>Last update: 25 Nov 2026</span>
+    <span>Last update: 10 Dec 2026</span>
   </footer>
 </body>
 </html>
